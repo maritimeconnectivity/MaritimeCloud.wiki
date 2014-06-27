@@ -1,0 +1,19 @@
+.Primitive Date Types
+|===
+|Name | Description | Java Type
+| boolean | True or false | java.lang.Boolean
+| binary  | Arbitrary bytes (no validation) | net.maritimecloud.util.Binary
+| decimal | Arbitrary-precision decimal | java.math.BigDecimal
+| double | 64-bit IEEE-754 floating point | java.lang.Double
+| float  | 32-bit IEEE-754 floating point | java.lang.Float
+| int    | 32-bit signed integer | java.lang.Integer
+| int64  | 64-bit signed integer | java.lang.Long
+| list   | Ordered collection of one or more elements | java.util.List
+| position |  Latitude+Longitude  (Decimal degrees 7 decimals) | net.maritimecloud.util.geometry.Position
+| positiontime | position + timestamp | net.maritimecloud.util.geometry.PositionTime
+| set   | Collection of one or more unique elements | java.util.List
+| text    | UTF-8 encoded string | java.lang.String
+| timestamp | Date plus time since epoch (64-bit) | java.util.Date
+| varint | Arbitrary-precision integer | java.math.BigInteger
+
+|===
