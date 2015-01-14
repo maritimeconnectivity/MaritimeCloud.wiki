@@ -1,0 +1,19 @@
+Too allow for rapid prototyping and easy testing of new services. The Maritime Cloud provides 3 different environments:
+
+Production: Our world wide production ready environment which is supervised 24/7
+* encryption is mandatory
+* only registered msdl messages?
+
+Test: A test enviroment (hmm som production)
+* encryption is mandatory
+* only registered msdl messages?
+
+Development:
+* encryption is optional
+* loosening up on the MSDL requirements
+
+
+They are all completely separated so it is impossible 
+
+Furthermore it is fairly easy to setup your own test environment.
+
